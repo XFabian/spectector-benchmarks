@@ -2,12 +2,16 @@
 
 This repository contains the benchmarks from the papers "Spectector:
 Principled Detection of Speculative Information Flows" (available
-[here](https://spectector.github.io/papers/spectector.pdf)) and 
+[here](https://spectector.github.io/papers/spectector.pdf)), 
 "Hardware/software contracts for secure speculation" (available
-[here](https://spectector.github.io/papers/hwsw-contracts.pdf)). 
+[here](https://spectector.github.io/papers/hwsw-contracts.pdf))
+and the journal version 
+"Detecting speculative leaks with compositional semantics" (available
+[here](https://spectector.github.io/papers/journal.pdf))
 
 Here we describe how to reproduce the experimental results from the
 Spectector's paper. For the hardware/software contracts paper, see the `hwsw-contracts` folder.
+For the journal paper see the `journal` folder as well.
 
 ## Case Study: Compiler countermeasures (Section VIII)
 
